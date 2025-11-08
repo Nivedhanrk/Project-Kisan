@@ -1,0 +1,17 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@keyframes zoomInOut {
+  0% { transform: scale(1); }
+  50% { transform: scale(1.05); }
+  100% { transform: scale(1); }
+}
+
+.carousel img {
+  animation: zoomInOut 10s ease-in-out infinite;
+}
+body {
+  background-color: #f0fdf4;
+  font-family: 'Manrope', 'Noto Sans', sans-serif;
+}
